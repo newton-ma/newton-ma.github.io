@@ -15,7 +15,7 @@ export const siteConfig = {
       name: "Radial Welding Robot",
       description:
         "A welding robot designed for pipline contruction.",
-      details: "Lead mechanical designe and prototyping.",
+      details: "Lead mechanical design and prototyping.",
       link: "/projects",
       skills: ["SolidWorks", "3D Printing", "Waterjet Cutting", "Arduino", "UART"],
       images: ["/430 Poster.webp", "/430 frame.gif"],
@@ -25,7 +25,7 @@ export const siteConfig = {
       name: "End Effectors for Laboratory Automation",
       description:
         "Interchangeable end effectors for a CNC-style lab robot.",
-      details: "Lead mechanical designe and prototyping.",
+      details: "Lead mechanical design and prototyping.",
       link: "",
       skills: ["SolidWorks", "3D Printing", "Arduino", "Raspberry Pi"],
       images: ["/330 Poster.webp"],
