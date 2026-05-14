@@ -5,35 +5,40 @@ export const siteConfig = {
   accentColor: "#1d4ed8",
   social: {
     email: "newton.ma123@gmail.com",
-    // linkedin: "https://linkedin.com/in/yourprofile",
-    // twitter: "https://x.com/rfitzio",
     github: "https://github.com/newton-ma",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
+    "A show case of my engineering projects and skills. Interested in robotics and automation.",
   skills: ["SolidWorks", "AutoCAD", "C", "Python", "KiCAD"],
   projects: [
     {
       name: "Radial Welding Robot",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
+        "A welding robot designed for pipline contruction.",
+      details: "Lead mechanical designe and prototyping.",
       link: "/projects",
-      skills: ["React", "Node.js", "AWS"],
+      skills: ["SolidWorks", "3D Printing", "Waterjet Cutting", "Arduino", "UART"],
+      images: ["/430 Poster.webp", "/430 frame.gif"],
+      video: "https://youtube.com/embed/A1vnifxuS8g?rel=0",
     },
     {
       name: "End Effectors for Laboratory Automation",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Interchangeable end effectors for a CNC-style lab robot.",
+      details: "Lead mechanical designe and prototyping.",
+      link: "",
+      skills: ["SolidWorks", "3D Printing", "Arduino", "Raspberry Pi"],
+      images: ["/330 Poster.webp"],
+      video: "https://www.youtube.com/embed/oTCGqGQnKaA?rel=0",
     },
-    {
-      name: "Pedometer Module for Casio",
-      description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
+    // {
+      // name: "Pedometer Module for Casio",
+      // description:
+      //   "",
+      // details: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
+      // link: "",
+      // skills: ["React", "Node.js", "AWS"],
+    // },
   ],
   // experience: [
   //   {
