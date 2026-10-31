@@ -19,7 +19,7 @@ export const siteConfig = {
       link: "/projects",
       skills: ["Python", "OpenCV", "Ultralytics YOLO"],
       images: [],
-      video: "https://youtube.com/embed/A1vnifxuS8g?rel=0",
+      video: "https://www.youtube.com/embed/2-l-Dp083Vo",
     },
     {
       name: "Radial Welding Robot",
