@@ -8,9 +8,19 @@ export const siteConfig = {
     github: "https://github.com/newton-ma",
   },
   aboutMe:
-    "A show case of my engineering projects and skills. Interested in robotics and automation.",
+    "A show case of my engineering projects and skills. Interested in automation.",
   skills: ["SolidWorks", "AutoCAD", "C", "Python", "KiCAD"],
   projects: [
+     {
+      name: "Clash Royale Computer Vision Model",
+      description:
+        "A computer vision model to ID and locate units in Clash Royale.",
+      details: "A WIP personal project to learn computer vision.",
+      link: "/projects",
+      skills: ["Python", "OpenCV", "Ultralytics YOLO"],
+      images: [],
+      video: "https://youtube.com/embed/A1vnifxuS8g?rel=0",
+    },
     {
       name: "Radial Welding Robot",
       description:
